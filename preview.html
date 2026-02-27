@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PartyGussy - Предпросмотр</title>
+    <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="logo">PartyGussy</h1>
+            <p class="subtitle">Задавай вопросы, отвечай смешно, побеждай!</p>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Play View -->
+            <div class="view active" id="play-view">
+                <div class="question-section">
+                    <div class="question-header">
+                        <h2>Текущий вопрос</h2>
+                        <div class="timer">
+                            <span class="timer-icon">⏰</span>
+                            <span class="timer-text">45м 23с</span>
+                        </div>
+                    </div>
+                    
+                    <div class="question-card">
+                        <p class="question-text">Что бы вы сделали, если бы проснулись размером с муравья?</p>
+                    </div>
+
+                    <div class="question-stats">
+                        <div class="stat">
+                            <span class="stat-icon">👥</span>
+                            <span>12 ответов</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-icon">🎯</span>
+                            <span>Активен</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="answer-section">
+                    <h3>Ваш ответ</h3>
+                    <textarea 
+                        class="answer-input" 
+                        placeholder="Ваш смешной ответ..."
+                        rows="4"
+                    ></textarea>
+                    <button class="submit-btn">
+                        <span>📤</span>
+                        Отправить ответ
+                    </button>
+                </div>
+
+                <!-- Voting Section (hidden by default) -->
+                <div class="voting-section" style="display: none;">
+                    <h3>Голосуйте за лучшие ответы!</h3>
+                    <div class="answers-list">
+                        <div class="answer-card winner-1">
+                            <div class="answer-content">
+                                <p>Я бы построил себе дом из спичек и стал бы королем муравьев!</p>
+                            </div>
+                            <div class="answer-votes">
+                                <div class="votes-count">
+                                    <span class="votes-number">42</span>
+                                    <span class="votes-label">голосов</span>
+                                </div>
+                                <span class="medal">🥇</span>
+                                <button class="vote-btn">Голосовать</button>
+                            </div>
+                        </div>
+
+                        <div class="answer-card winner-2">
+                            <div class="answer-content">
+                                <p>Сначала бы испугался, потом привык и стал бы супергероем для насекомых!</p>
+                            </div>
+                            <div class="answer-votes">
+                                <div class="votes-count">
+                                    <span class="votes-number">28</span>
+                                    <span class="votes-label">голосов</span>
+                                </div>
+                                <span class="medal">🥈</span>
+                                <button class="vote-btn">Голосовать</button>
+                            </div>
+                        </div>
+
+                        <div class="answer-card winner-3">
+                            <div class="answer-content">
+                                <p>Попросил бы у паука одолжить интернет, чтобы запостить в TikTok!</p>
+                            </div>
+                            <div class="answer-votes">
+                                <div class="votes-count">
+                                    <span class="votes-number">15</span>
+                                    <span class="votes-label">голосов</span>
+                                </div>
+                                <span class="medal">🥉</span>
+                                <button class="vote-btn">Голосовать</button>
+                            </div>
+                        </div>
+
+                        <div class="answer-card">
+                            <div class="answer-content">
+                                <p>Стал бы самым быстрым курьером в мире насекомых!</p>
+                            </div>
+                            <div class="answer-votes">
+                                <div class="votes-count">
+                                    <span class="votes-number">8</span>
+                                    <span class="votes-label">голосов</span>
+                                </div>
+                                <button class="vote-btn">Голосовать</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile View -->
+            <div class="view" id="profile-view">
+                <div class="profile-header">
+                    <div class="avatar">👤</div>
+                    <h2>Игрок</h2>
+                    <p class="platform">Веб</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card coins">
+                        <div class="stat-icon">💰</div>
+                        <div class="stat-value">250</div>
+                        <div class="stat-label">Монет</div>
+                    </div>
+                    <div class="stat-card wins">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-value">5</div>
+                        <div class="stat-label">Побед</div>
+                    </div>
+                    <div class="stat-card answers">
+                        <div class="stat-icon">💬</div>
+                        <div class="stat-value">23</div>
+                        <div class="stat-label">Ответов</div>
+                    </div>
+                </div>
+
+                <div class="profile-details">
+                    <h3>Статистика</h3>
+                    <div class="detail-item">
+                        <span>Созданных вопросов</span>
+                        <span class="detail-value">3</span>
+                    </div>
+                    <div class="detail-item">
+                        <span>Данных голосов</span>
+                        <span class="detail-value">18</span>
+                    </div>
+                    <div class="detail-item">
+                        <span>Дата регистрации</span>
+                        <span class="detail-value">15.12.2024</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- History View -->
+            <div class="view" id="history-view">
+                <h2>История</h2>
+                
+                <div class="tabs">
+                    <button class="tab active" data-tab="questions">Мои вопросы</button>
+                    <button class="tab" data-tab="answers">Мои ответы</button>
+                </div>
+
+                <div class="history-list">
+                    <div class="history-item">
+                        <div class="history-icon">❓</div>
+                        <div class="history-content">
+                            <p class="history-text">Что бы вы сделали, если бы проснулись размером с муравья?</p>
+                            <div class="history-meta">
+                                <span>⏰ 15.12.2024, 14:30</span>
+                                <span class="status-badge active">Активен</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="history-item">
+                        <div class="history-icon">💬</div>
+                        <div class="history-content">
+                            <p class="history-text">Я бы построил себе дом из спичек и стал бы королем муравьев!</p>
+                            <div class="history-meta">
+                                <span>⏰ 14.12.2024, 10:15</span>
+                                <span class="votes-badge">🏆 42 голосов</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rules View -->
+            <div class="view" id="rules-view">
+                <h2>Правила игры</h2>
+
+                <div class="rule-card rule-1">
+                    <div class="rule-icon">❓</div>
+                    <div class="rule-content">
+                        <h3>Задай вопрос</h3>
+                        <p>Создай анонимный вопрос до 150 символов и выбери время его активности (от 5 минут до 2 часов)</p>
+                    </div>
+                </div>
+
+                <div class="rule-card rule-2">
+                    <div class="rule-icon">⏰</div>
+                    <div class="rule-content">
+                        <h3>Жди ответов</h3>
+                        <p>Пока вопрос активен, другие игроки могут присоединиться и ответить на него. Чем смешнее ответ, тем лучше!</p>
+                    </div>
+                </div>
+
+                <div class="rule-card rule-3">
+                    <div class="rule-icon">💬</div>
+                    <div class="rule-content">
+                        <h3>Отвечай смешно</h3>
+                        <p>Напиши самый смешной и оригинальный ответ. Один вопрос - один ответ от каждого игрока.</p>
+                    </div>
+                </div>
+
+                <div class="rule-card rule-4">
+                    <div class="rule-icon">👥</div>
+                    <div class="rule-content">
+                        <h3>Голосуй</h3>
+                        <p>После истечения времени начинается голосование. Голосуй за лучшие ответы (не за свой!). Можно голосовать анонимно.</p>
+                    </div>
+                </div>
+
+                <div class="rule-card rule-5">
+                    <div class="rule-icon">🏆</div>
+                    <div class="rule-content">
+                        <h3>Побеждай</h3>
+                        <p>Топ-3 ответа с наибольшим количеством голосов получают награды: 1 место - 100 монет, 2 место - 50 монет, 3 место - 25 монет</p>
+                    </div>
+                </div>
+
+                <div class="rule-card rule-6">
+                    <div class="rule-icon">💰</div>
+                    <div class="rule-content">
+                        <h3>Копи монеты</h3>
+                        <p>Зарабатывай монеты за победы и используй их для будущих функций игры. Стань лучшим игроком!</p>
+                    </div>
+                </div>
+
+                <div class="tip-box">
+                    <h3>💡 Совет</h3>
+                    <p>Будь креативным! Самые смешные и неожиданные ответы получают больше голосов. Не бойся экспериментировать и веселиться!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Menu -->
+        <nav class="bottom-menu">
+            <button class="menu-item active" data-view="play">
+                <span class="menu-icon">🎮</span>
+                <span class="menu-label">Играть</span>
+            </button>
+            <button class="menu-item" data-view="profile">
+                <span class="menu-icon">👤</span>
+                <span class="menu-label">Профиль</span>
+            </button>
+            <button class="menu-item" data-view="history">
+                <span class="menu-icon">📜</span>
+                <span class="menu-label">История</span>
+            </button>
+            <button class="menu-item" data-view="rules">
+                <span class="menu-icon">📖</span>
+                <span class="menu-label">Правила</span>
+            </button>
+            <button class="menu-item" data-view="logout">
+                <span class="menu-icon">🚪</span>
+                <span class="menu-label">Выйти</span>
+            </button>
+        </nav>
+    </div>
+
+    <script src="preview.js"></script>
+</body>
+</html>
+

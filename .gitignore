@@ -37,7 +37,6 @@ next-env.d.ts
 
 # documentation and preview files
 *.md
-!README.md
 preview.*
 *.sql
 

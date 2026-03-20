@@ -1,0 +1,22 @@
+name: Mirror to jnitroun-hue
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push to jnitroun-hue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git push https://x-access-token:${{ secrets.JNITROUN_PAT }}@github.com/jnitroun-hue/PartyGussy.git main
+        env:
+          JNITROUN_PAT: ${{ secrets.JNITROUN_PAT }}
